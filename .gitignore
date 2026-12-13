@@ -1,0 +1,43 @@
+# Credential / config hasil decrypt — JANGAN commit
+usr_config.xml
+usr_config_decrypted.xml
+*_decrypted.xml
+*.bak
+*.bin
+
+# Catatan berisi serial / MAC / kredensial
+*secret*.txt
+*cred*.txt
+*serial*.txt
+*mac*.txt
+notes*.md
+secrets.md
+
+# File lokal agent AI & eksperimen internal
+AGENTS.md
+SKILL.md
+MASTER_PROMPT.md
+EVIDENCE_LOG.md
+checkpoint.md
+asdasd/
+.omp/
+langkah decrypt pppoe.txt
+
+# Biner vendor & skrip analisis sementara
+passpppoe.so
+passpppoe_analysis.txt
+analyze_*.py
+check_elf.sh
+get_strings.ps1
+disasm_full.txt
+trace_out.txt
+plt_map.json
+
+# Build artifacts & tools pihak ketiga (distribusi .exe via GitHub Releases)
+app/dist/
+app/build/
+tools/
+
+# Python cache
+__pycache__/
+*.pyc
